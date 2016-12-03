@@ -1,6 +1,6 @@
 ## Next Workitems
  * FieldTypes + Validation
- * CRUD with InMemory storage
+ * CRUD with InMemory storage (singleton + non-singleton)
 
 ## High Level Plan
 
