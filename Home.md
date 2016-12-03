@@ -1,4 +1,8 @@
-## Scratchpad
+## Next Workitems
+ * FieldTypes + Validation
+ * CRUD with InMemory storage
+
+## High Level Plan
 
 Possible rev components
 
