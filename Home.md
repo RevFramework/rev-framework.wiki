@@ -2,6 +2,9 @@
  * FieldTypes + Validation
  * CRUD with InMemory storage (singleton + non-singleton)
 
+Prior to initial release:
+ * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
+
 ## High Level Plan
 
 Possible rev components
