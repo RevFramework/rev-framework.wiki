@@ -19,6 +19,7 @@ Phase 2:
 
 Phase 3:
 * rev-admin - auto-generated admin interface for CRUD on rev models (Hapi)
+* i18n
 
 Phase 4:
 * rev-model-migrations - database schema updates based on rev metadata
