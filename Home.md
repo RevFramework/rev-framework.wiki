@@ -4,6 +4,7 @@
  * Demo project (react / redux / redux-forms ?)
 
 ### Prior to initial release:
+ * Async validators
  * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
 
 ### Post initial release
