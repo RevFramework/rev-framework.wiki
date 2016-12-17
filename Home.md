@@ -1,9 +1,13 @@
-## Next Workitems
+### Next Workitems
  * FieldTypes + Validation
  * CRUD with InMemory storage (singleton + non-singleton)
+ * Demo project (react / redux / redux-forms ?)
 
-Prior to initial release:
+### Prior to initial release:
  * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
+
+### Post initial release
+ * Strategy to support timezones?
 
 ## High Level Plan
 
