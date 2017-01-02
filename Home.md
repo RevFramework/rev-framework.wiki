@@ -7,6 +7,11 @@
  * Async validators
  * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
 
+### Stuff for rev-forms (IFieldOptions)
+ * Support for readonly + hidden fields (with conditional function)
+ * Radio / checkbox option for (multi-)select fields
+ * Support for Size option
+
 ### Post initial release
  * Strategy to support timezones?
 
