@@ -14,6 +14,7 @@
 
 ### Post initial release
  * Strategy to support timezones?
+ * RelatedRecord and RelatedRecordList fields (for model relations)
 
 ## High Level Plan
 
