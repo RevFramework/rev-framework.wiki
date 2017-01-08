@@ -1,10 +1,10 @@
 ### Next Workitems
- * FieldTypes + Validation
+ * IWhereQuery implementation + validation
  * CRUD with InMemory storage (singleton + non-singleton)
- * Demo project (react / redux / redux-forms ?)
+ * Examples for rev-model usage
+ * rev-forms-materialui + demo project
 
 ### Prior to initial release:
- * Async validators
  * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
 
 ### Stuff for rev-forms (IFieldOptions)
