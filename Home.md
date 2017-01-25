@@ -1,8 +1,10 @@
 ### Next Workitems
+ * Decorators for class to define field metadata (doing it seperately is annoying)
+ * field list should be stored as a dictionary instead of an array. No real need for a default field order as 90% of the time users will be listing the fields in order when defining forms / views / apis.
+ * rev-forms-materialui + demo project
  * IWhereQuery implementation + validation
  * CRUD with InMemory storage (singleton + non-singleton)
  * Examples for rev-model usage
- * rev-forms-materialui + demo project
 
 ### Prior to initial release:
  * Add support for NODE_ENV=production for removing developer-error checks (minimises code size)
